@@ -4258,5 +4258,20 @@
     "ru": "Обновлены зависимости.",
     "ko": "종속성 업데이트 완료.",
     "ar": "تم تحديث التبعيات."
+  },
+  "3.1.3": {
+    "en": "Reduced app download size.",
+    "nl": "De downloadgrootte van de app is verkleind.",
+    "da": "Appens downloadstørrelse er reduceret.",
+    "de": "Die Downloadgröße der App wurde reduziert.",
+    "es": "Se ha reducido el tamaño de descarga de la aplicación.",
+    "fr": "La taille de téléchargement de l’application a été réduite.",
+    "it": "È stata ridotta la dimensione del download dell’app.",
+    "no": "Appens nedlastingsstørrelse er redusert.",
+    "sv": "Appens nedladdningsstorlek har minskats.",
+    "pl": "Zmniejszono rozmiar pobierania aplikacji.",
+    "ru": "Уменьшен размер загрузки приложения.",
+    "ko": "앱 다운로드 크기를 줄였습니다.",
+    "ar": "تم تقليل حجم تنزيل التطبيق."
   }
 }
